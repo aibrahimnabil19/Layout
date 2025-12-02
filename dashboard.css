@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+  height: 100%;
+}
+.container{
+    max-width: 1080px;
+    margin: 0 auto;
+    min-height: 100vh;       
+    display: flex;           
+    align-items: stretch;
+}
+header{
+    flex-shrink: 0;
+    width: 216px;
+    background-color: #4373CD;
+    display: flex;
+    flex-direction: column;
+    color: #FFF;
+    font-family: Inter;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    z-index: 1;  
+    
+}
+.section{
+    flex: 1;        
+    /* background-color: #ADC8FA; */
+    min-height: 100%;  
+    
+}
+li{
+    list-style: none;
+}
+h2{
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+.h{
+    align-items: center;
+    height: 70px;
+    width: auto;
+    padding: 20px;
+}
+li{
+    margin-top: 10px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+ul{
+    padding-left: 20px;
+}
+.section nav{
+    align-items: center;
+    height: 70px;
+    width: auto;
+    padding: 20px;
+    background-color:#ADC8FA;
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+.rectangle{
+    height: 20px;
+    width: 60px;
+    background-color: #4373CD;
+}
+.circle{
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    background-color: #4373CD;
+}
+.cards{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 30px;
+}
+.cards div{
+    max-width: 864px;
+    margin: 0;
+    /* background-color: #ADC8FA; */
+    /* height:50px; */
+}
+.first-div, .second-div, .third-div{
+    display: flex;
+    justify-content: space-between;
+}
+.first-div div{
+    width: 248px;
+    height: 200px;
+    background-color:#ADC8FA;
+    border-radius: 8px;
+}
+
+.second-div div:first-child{
+    width: 525px;
+    height: 200px;
+    background-color:#ADC8FA;
+    border-radius: 8px;
+}
+.second-div div:last-child{
+    width: 248px;
+    height: 200px;
+    background-color:#ADC8FA;
+    border-radius: 8px;
+}
+.third-div div{
+    width: 382px;
+    height: 200px;
+    background-color:#ADC8FA;
+    border-radius: 8px;
+}
+.last-div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 864px;
+    background-color: #ADC8FA;
+    /* width: 100%; */
+    border-radius: 8px;
+    height: 300px;
+    padding:20px;
+}
+.last-div div{
+    width: 100%;
+    background-color: #4373CD;
+    height: 50px;
+    border-radius: 8px;
+}
