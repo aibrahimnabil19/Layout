@@ -7,6 +7,10 @@
     max-width: 1080px;
     margin: 0 auto;
 }
+a{
+    text-decoration: none;
+    color: black;
+}
 header div{
     background-color: #ADC8FA;
     display: flex;
@@ -15,6 +19,7 @@ header div{
     width: auto;
     height: 100px;
     border-radius: 10px;
+    justify-content: center;
 }
 .two-boxes{
     display: flex;
