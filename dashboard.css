@@ -1,3 +1,6 @@
+:root{
+    --sidebar-w: 216px;
+}
 * {
     margin: 0;
     padding: 0;
@@ -7,8 +10,9 @@ html, body {
   height: 100%;
 }
 .container{
-    max-width: 1080px;
-    margin: 0 auto;
+    /* max-width: 1080px; */
+    /* margin: 0 auto; */
+    padding-left: var(--sidebar-w);
     min-height: 100vh;       
     display: flex;           
     align-items: stretch;
@@ -21,10 +25,11 @@ header{
     flex-direction: column;
     color: #FFF;
     font-family: Inter;
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
     height: 100vh;
-    z-index: 1;  
+    z-index: 10;  
     
 }
 .section{
@@ -46,6 +51,7 @@ h2{
     height: 70px;
     width: auto;
     padding: 20px;
+    border-bottom: 1px solid white;
 }
 li{
     margin-top: 10px;
@@ -64,9 +70,11 @@ ul{
     background-color:#ADC8FA;
     display: flex;
     justify-content: space-between;
+    border-bottom: black;
     position: sticky;
     top: 0;
     z-index: 1;
+    border-bottom: 1px solid black;
 }
 .rectangle{
     height: 20px;
@@ -86,7 +94,7 @@ ul{
     gap: 30px;
 }
 .cards div{
-    max-width: 864px;
+    /* max-width: 864px; */
     margin: 0;
     /* background-color: #ADC8FA; */
     /* height:50px; */
@@ -96,26 +104,26 @@ ul{
     justify-content: space-between;
 }
 .first-div div{
-    width: 248px;
+    width: 348px;
     height: 200px;
     background-color:#ADC8FA;
     border-radius: 8px;
 }
 
 .second-div div:first-child{
-    width: 525px;
+    width: 790px;
     height: 200px;
     background-color:#ADC8FA;
     border-radius: 8px;
 }
 .second-div div:last-child{
-    width: 248px;
+    width: 348px;
     height: 200px;
     background-color:#ADC8FA;
     border-radius: 8px;
 }
 .third-div div{
-    width: 382px;
+    width: 582px;
     height: 200px;
     background-color:#ADC8FA;
     border-radius: 8px;
@@ -125,7 +133,7 @@ ul{
     flex-direction: column;
     justify-content: space-between;
     width: 100%;
-    max-width: 864px;
+    max-width: 1250px;
     background-color: #ADC8FA;
     /* width: 100%; */
     border-radius: 8px;
